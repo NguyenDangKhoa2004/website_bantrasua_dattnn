@@ -1,0 +1,120 @@
+/* Toàn trang */
+body {
+    font-family: "Roboto", sans-serif;
+    background: linear-gradient(to right, #2d1a14, #604235);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Khung chính */
+.auth-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-box {
+    width: 380px;
+    padding: 35px 30px;
+    background: rgba(60, 31, 23, 0.95);
+    border-radius: 16px;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+    text-align: center;
+    animation: slideDown 0.4s ease;
+}
+
+/* Animation mượt */
+@keyframes slideDown {
+    from { transform: translateY(-20px); opacity: 0; }
+    to   { transform: translateY(0); opacity: 1; }
+}
+
+/* Logo */
+.auth-box img {
+    width: 110px;
+    margin-bottom: 15px;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.15);
+}
+
+/* Tiêu đề */
+.auth-box h2 {
+    color: #fff5e6;
+    font-size: 24px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Input */
+.auth-box input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #8d5a45;
+    background: #fff9f3;
+    font-size: 16px;
+    color: #4e2e22;
+    transition: 0.3s ease;
+}
+
+.auth-box input:focus {
+    border-color: #ffb46a;
+    outline: none;
+    box-shadow: 0 0 8px rgba(255, 180, 106, 0.6);
+}
+
+/* Button */
+.auth-box button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: #a96a4a;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-weight: 600;
+}
+
+.auth-box button:hover {
+    background: #87553a;
+    transform: translateY(-2px);
+}
+
+/* Error message */
+.auth-box .error {
+    color: #ff4d4d;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+/* Link chuyển trang */
+.switch-link {
+    margin-top: 15px;
+    color: #ffe8d2;
+    font-size: 15px;
+}
+
+.switch-link a {
+    color: #ffb46a;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.switch-link a:hover {
+    color: #ffd29c;
+}

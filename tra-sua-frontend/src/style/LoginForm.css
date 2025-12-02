@@ -1,0 +1,161 @@
+/* user/src/components/LoginForm.css */
+
+/* Container for the entire login form */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+}
+
+/* Login box */
+.auth-box {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Form heading */
+.auth-box h2 {
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-size: 1.8rem;
+}
+
+/* Form inputs */
+.auth-box input {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.auth-box input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* Submit button */
+.auth-box button[type="submit"] {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.auth-box button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+/* Forgot password button */
+.forgot-password {
+  margin: 1rem 0;
+  text-align: right;
+}
+
+.forgot-password-btn {
+  background: none;
+  border: none;
+  color: #007bff;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.forgot-password-btn:hover {
+  text-decoration: underline;
+}
+
+/* Divider */
+.divider {
+  margin: 1.5rem 0;
+  position: relative;
+  text-align: center;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 40%;
+  height: 1px;
+  background: #ddd;
+}
+
+.divider::before {
+  left: 0;
+}
+
+.divider::after {
+  right: 0;
+}
+
+/* Google Login button wrapper */
+.google-login-wrapper {
+  margin: 1rem 0;
+  display: flex;
+  justify-content: center;
+}
+
+/* Style the Google Login button */
+.google-login-wrapper > div {
+  width: 100% !important; /* Ensure the button takes full width of the wrapper */
+  max-width: 300px !important; /* Limit the max width */
+}
+
+/* Target the Google button directly (inspect the DOM to confirm the class) */
+.google-login-wrapper .g_id_signin {
+  display: flex;
+  justify-content: center;
+}
+
+/* Customize the Google button */
+.google-login-wrapper button {
+  background-color: #4285f4 !important; /* Google blue */
+  color: white !important;
+  border: none !important;
+  border-radius: 4px !important;
+  padding: 0.75rem !important;
+  font-size: 1rem !important;
+  font-family: "Roboto", sans-serif !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+  transition: background-color 0.3s !important;
+}
+
+.google-login-wrapper button:hover {
+  background-color: #3267d6 !important; /* Darker blue on hover */
+}
+
+/* Switch link (Register) */
+.switch-link {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.switch-link a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.switch-link a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,35 @@
+[2025-11-17 07:52:44] 🌟 SESSION: Array
+(
+)
+
+[2025-11-17 07:52:44] 🌟 POST data: {"username":"ton","phone":"0387646725","address":"tesst123","email":"ton@gmail.com","action":"updateByAdmin","user_id":"1"}
+[2025-11-17 07:52:44] 🌟 isAdmin: , adminQuyen: 0
+[2025-11-17 07:52:44] ❌ Không đủ quyền admin
+[2025-11-17 08:00:18] 🌟 SESSION: Array
+(
+)
+
+[2025-11-17 08:00:18] 🌟 POST data: {"action":"updateByAdmin","user_id":"1","username":"ton","phone":"0387646725","address":"tesst123","email":"ton@gmail.com"}
+[2025-11-17 08:00:18] 🌟 isAdmin: , adminQuyen: 0
+[2025-11-17 08:00:18] ❌ Không đủ quyền admin
+[2025-11-17 08:01:49] 🌟 SESSION: Array
+(
+)
+
+[2025-11-17 08:01:49] 🌟 POST data: {"action":"updateByAdmin","user_id":"1","username":"ton","phone":"0387646725","address":"tesst123","email":"ton@gmail.com"}
+[2025-11-17 08:01:49] 🌟 isAdmin: , adminQuyen: 0
+[2025-11-17 08:01:49] ❌ Không đủ quyền admin
+[2025-11-17 08:06:09] 🌟 SESSION: Array
+(
+)
+
+[2025-11-17 08:06:09] 🌟 POST data: {"action":"updateByAdmin","user_id":"1","username":"ton","phone":"0387646725","address":"tesst123","email":"ton@gmail.com"}
+[2025-11-17 08:06:09] 🌟 isAdmin: , adminQuyen: 0
+[2025-11-17 08:06:09] ❌ Không đủ quyền admin
+[2025-11-17 08:07:34] 🌟 SESSION: Array
+(
+)
+
+[2025-11-17 08:07:34] 🌟 POST data: {"action":"updateByAdmin","user_id":"1","username":"ton","phone":"0387646725","address":"tesst123","email":"ton@gmail.com"}
+[2025-11-17 08:07:34] 🌟 isAdmin: , adminQuyen: 0
+[2025-11-17 08:07:34] ❌ Không đủ quyền admin
